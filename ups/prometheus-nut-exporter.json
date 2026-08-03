@@ -531,7 +531,7 @@
         "type": "prometheus",
         "uid": "prometheus"
       },
-      "description": "UPS internal temperature (ups.temperature). SLA packs heat the chassis; >40 °C is concerning.",
+      "description": "UPS internal temperature (ups.temperature). SLA packs heat the chassis; >45 °C is concerning.",
       "fieldConfig": {
         "defaults": {
           "decimals": 1,
@@ -545,11 +545,11 @@
               },
               {
                 "color": "orange",
-                "value": 35
+                "value": 40
               },
               {
                 "color": "red",
-                "value": 40
+                "value": 45
               }
             ]
           },
@@ -1411,11 +1411,11 @@
               },
               {
                 "color": "orange",
-                "value": 35
+                "value": 40
               },
               {
                 "color": "red",
-                "value": 40
+                "value": 45
               }
             ]
           },
@@ -1544,6 +1544,6 @@
   "timezone": "",
   "title": "NODE - UPS NUT Exporter",
   "uid": "39-PZnrf",
-  "version": 2,
+  "version": 3,
   "weekStart": ""
 }
